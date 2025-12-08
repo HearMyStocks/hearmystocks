@@ -7,6 +7,9 @@ Function Introduction
 2. Can set the broadcast content (time, name, code, price, increase, trading volume);
 3. There will be automatic reminders when the price falls below the lowest price or breaks through the highest price;
 
+Download:
+Android:
+iOS:https://itunes.apple.com/app/id6755647006
 
 Contact us:
 
