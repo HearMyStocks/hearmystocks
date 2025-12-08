@@ -8,7 +8,9 @@ Function Introduction
 3. There will be automatic reminders when the price falls below the lowest price or breaks through the highest price;
 
 Download:
-Android:
+
+Android:https://github.com/hearmystocks/hearmystocks/blob/7bf60c33ad0e5569b9fe23fa06a4fe13f009f6ae/hearmystocks1.5.0.apk
+
 iOS:https://itunes.apple.com/app/id6755647006
 
 Contact us:
